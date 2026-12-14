@@ -1,0 +1,26 @@
+==================================================
+      UNIVERSITY SERVER - FULL SYSTEM REPORT
+      Generated on: Mon Dec 14 01:00:01 PKT 2026
+==================================================
+
+[1] ONLINE USERS
+furqan   pts/1        2026-12-14 00:19
+
+[2] MEMORY STATUS
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       515Mi       7.0Gi       4.4Mi       253Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+[3] TOP 5 MEMORY EATING PROCESSES
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         258  0.0  0.4 123484 32688 ?        Ssl  00:19   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         174  0.0  0.3  44112 29892 ?        Ss   00:19   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root          50  0.0  0.2  50408 16740 ?        S<s  00:19   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.0  0.1  24540 15624 ?        Ss   00:19   0:01 /sbin/init
+root         865  0.0  0.1 1792044 15268 ?       Ssl  00:50   0:00 /usr/libexec/wsl-pro-service
+
+[4] DISK USAGE
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  2.7G  953G   1% /
+
+================= END OF REPORT ==================
